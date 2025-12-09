@@ -1,3 +1,4 @@
+#يوسف رضا السيد رمضان
 from tkinter import *
 from tkinter import ttk
 
@@ -30,4 +31,5 @@ mybutton4 = Radiobutton(frame, text="option 2")
 mybutton4.pack(pady=10)
 mybutton5 = ttk.Radiobutton(frame, text="option 2")
 mybutton5.pack(pady=10)
+
 root.mainloop()
